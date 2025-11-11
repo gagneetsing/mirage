@@ -1,0 +1,7 @@
+{
+  "total_records": 4000,
+  "complete_pairs": 2000,
+  "incomplete_pairs": 0,
+  "missing_images": 0,
+  "can_sample_500": true
+}
